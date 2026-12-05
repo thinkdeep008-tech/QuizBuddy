@@ -57,30 +57,48 @@ a:hover {
   color: var(--main-color-hover);
 }
 
-/* Theme toggle button (fixed, top right) */
+/* Theme toggle button (fixed, bottom right) */
 .theme-toggle {
   position: fixed;
-  top: 12px;
-  right: 12px;
-  z-index: 1000;
-  width: 40px;
-  height: 40px;
+  bottom: 20px;
+  right: 20px;
+  top: auto;
+  z-index: 99999;
+
+  width: 45px;
+  height: 45px;
+
   display: flex;
   align-items: center;
   justify-content: center;
+
   border-radius: 50%;
   border: 1px solid var(--secondary-color);
+
   background: var(--surface);
   color: var(--text);
+
   box-shadow: var(--box-shadow);
   cursor: pointer;
+
+  transition: all 0.3s ease;
 }
 
 .theme-toggle:hover {
   border-color: var(--main-color);
+  transform: scale(1.08);
 }
 
 .theme-toggle svg {
   width: 20px;
   height: 20px;
 }
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .theme-toggle {
+    bottom: 16px;
+    right: 16px;
+    width: 42px;
+    height: 42px;
+  }
